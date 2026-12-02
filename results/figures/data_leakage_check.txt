@@ -1,0 +1,24 @@
+DATA LEAKAGE CHECK
+
+1. Target variable:
+Weekly_Sales is not included in training features.
+Status: PASSED
+
+2. Feature consistency:
+Training and testing datasets contain identical features.
+Status: PASSED
+
+3. Temporal separation:
+Training period: 2010-02-05 to 2012-04-06
+Testing period: 2012-04-13 to 2012-10-26
+No overlapping dates were found.
+Status: PASSED
+
+4. Missing values:
+Training missing values: 0
+Testing missing values: 0
+Status: PASSED
+
+Conclusion:
+No obvious target leakage or temporal overlap was detected.
+Feature availability at forecast time requires additional consideration.
